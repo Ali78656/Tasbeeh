@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A clean, modern Tasbeeh counter." />
+    <title>Tasbeeh Counter</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <div class="main" role="region" aria-label="Counter">
+        <h1>Tasbeeh Counter</h1>
+        <span class="value" aria-live="polite" aria-atomic="true">0</span>
+        <div class="controls" role="group" aria-label="Counter controls">
+          <button
+            class="btn decrease"
+            aria-label="Decrease count"
+            title="Decrease (ArrowDown or -)"
+          >
+            −
+          </button>
+          <button class="btn reset" aria-label="Reset count" title="Reset (R)">
+            Reset
+          </button>
+          <button
+            class="btn increase"
+            aria-label="Increase count"
+            title="Increase (ArrowUp or +)"
+          >
+            +
+          </button>
+        </div>
+      </div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
